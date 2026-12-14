@@ -7,10 +7,10 @@ Magyar nyelvű, gyakorlatorientált jegyzet az ADATB2 Oracle SQL/PLSQL témáiho
 ## Tartalom
 
 - [1. Oracle SQL és adatbázis-alapok](docs/sql-plsql-alapok.md)
-- [2. A pót ZH feladatsorának értelmezése](docs/potzh-feladatsor.md)
+- [2. Általános SQL és PL/SQL megoldási minták](docs/megoldasi-mintak.md)
 - [3. Gyakorló SQL-példák](examples/alapmintak.sql)
 
-## A feladatsor fő témái
+## A segédlet fő témái
 
 1. Séma létrehozása és jogosultságok
 2. Táblák, adattípusok és megszorítások
@@ -38,5 +38,5 @@ Magyar nyelvű, gyakorlatorientált jegyzet az ADATB2 Oracle SQL/PLSQL témáiho
 
 ## Forrás és pontosság
 
-A ZH-specifikus követelmények a feltöltött **Adatbázis 2 pót ZH** feladatsor alapján készültek. A példák általános oktatási minták; a pontos oszlopneveket, adattípusokat és követelményeket mindig az aktuális feladatlap és a mellékelt `insert.sql` szerint kell ellenőrizni.
+A dokumentáció általános Oracle SQL/PLSQL mintákat mutat be. A példák oktatási célúak; a saját feladatodhoz mindig igazítsd a neveket, adattípusokat és feltételeket.
 
